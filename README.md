@@ -3,6 +3,8 @@
 I'm **Alexan Girault**, an 18-year-old developer from France 🇫🇷.  
 I build **websites**, develop **on-demand solutions**, and craft **custom AI and automations** using Python and JavaScript.
 
+My Website : [AG-Tech](https://ag-tech.netlify.app)
+
 Feel free to explore my past projects or reach out via [email](mailto:your@email.com) or [LinkedIn](https://www.linkedin.com/in/alexan-girault-24aa2b29b/).
 
 ---
