@@ -1,29 +1,21 @@
-# Hey 👋 What's up?
+### Alexan Girault
 
-I'm **Alexan Girault**, an 18-year-old developer from France 🇫🇷.  
-I build **websites**, develop **on-demand solutions**, and craft **custom AI and automations** using Python and JavaScript.
+Engineering student at **ENSEA** (Electronics, Computer Science & Embedded Systems), with a CPGE (MPSI/MP) background.  
+Combining analytical rigor with hands-on skills in microcontrollers, prototyping, and software engineering.
 
-My Website : [AG-Tech](https://ag-tech.netlify.app)
-
-Feel free to explore my past projects or reach out via [email](mailto:your@email.com) or [LinkedIn](https://www.linkedin.com/in/alexan-girault-24aa2b29b/).
+> Looking for a **Summer 2027 Engineering Assistant Internship / CDD** in Electronics, Embedded Systems, or Software.
 
 ---
 
-## 👨‍💻 About Me
-- ✨ Creating bugs since 2025  
-- 📚 Currently learning **React**, **Node.js** and **C/C++**  
-- 🎯 My goal: Become a **Data Scientist**
+#### Technical Stack
+- **Embedded & Hardware:** C, STM32 (`STM32CubeIDE`, GPIO, UART), Oscilloscope, Multimeter, Soldering & board diagnostics
+- **Software & DevOps:** Python, SQL, Linux (Ubuntu / Debian), Bash, Docker, Git / GitHub, GitHub Actions (CI/CD), LaTeX, Typst
+- **CAD & Prototyping:** SolidWorks, Fusion 360, Onshape, FDM 3D Printing
 
----
+#### Highlighted Projects
+- [**TIPE_Boomerang**](https://github.com/alexangrlt/TIPE_Boomerang) — 3D aerodynamic flight simulation (BEM, RK4 numerical integration, quaternions) validated with FDM-printed prototypes.
+- [**odoo-docker**](https://github.com/alexangrlt/odoo-docker) — Custom Odoo 18 ERP module containerized with Docker & PostgreSQL, with automated GitHub Actions CI/CD deployment to GHCR.
+- **Robotics & Aerospace (ENSEA)** — Member of **ARES** (French Robotics Cup) and **CanSat** participant (can-sized nanosatellite: telemetry, sensors, parachute recovery).
 
-## 🛠️ Languages & Tools
-<img src="https://skillicons.dev/icons?i=html,css,js,python" alt="Languages" />
-
-## ⚙️ Frameworks & Services
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
-![Auth0](https://img.shields.io/badge/Auth0-EB5424?style=for-the-badge&logo=auth0&logoColor=white)
-
----
-
-Thanks for stopping by! ⭐
+#### Contact
+[LinkedIn](https://linkedin.com/in/alexan-girault) · [Email](mailto:alexangirault@gmail.com)
