@@ -3,7 +3,7 @@
 Engineering student at **ENSEA** (Electronics, Computer Science & Embedded Systems), with a CPGE (MPSI/MP) background.  
 Combining analytical rigor with hands-on skills in microcontrollers, PCB/CAD design, prototyping, and software engineering.
 
-> Looking for a **Summer 2027 Engineering Assistant Internship / CDD** in Electronics, Embedded Systems, or Software (`Cergy / Reims · France`).
+> Looking for a **Summer 2027 Engineering Assistant Internship / CDD** in Electronics, Embedded Systems, or Software (`Cergy (IDF) / Reims · France`).
 
 ---
 
